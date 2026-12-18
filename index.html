@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Watch three open models build the same Santa's workshop</title>
-<meta name="description" content="One prompt, three open models, one Santa's workshop each. Play every build, see what each run cost in Kilo, and read the code.">
+<title>Santa's workshop, built three ways</title>
+<meta name="description" content="One prompt, three open models, three Santa's workshops built from scratch. Play each one in your browser.">
 <style>
   :root {
     --pine:#0a2924; --pine-2:#0f3a32; --panel:rgba(8,33,30,.78); --line:rgba(255,231,172,.38);
@@ -126,47 +126,26 @@
     <img src="img/glm.jpg" alt="">
   </div>
   <div class="wrap">
-    <div class="eyebrow">Same prompt, three open models</div>
-    <h1>Don't pick open models from a table. <em>Watch them build.</em></h1>
-    <p class="sub">One prompt asked three open models to build an interactive 3D Santa's workshop. Play each build, see what its run cost in Kilo, then choose.</p>
+    <div class="eyebrow">One prompt, three open models</div>
+    <h1>Santa's workshop, <em>built three ways</em></h1>
+    <p class="sub">Three open models got the same prompt and built a Santa's workshop from scratch. Watch the elves raise the hall, look underground, and walk the finished workshop in first person.</p>
     <div class="ctas">
       <a class="btn btn-kilo" href="#builds">&#9654; Play the builds</a>
-      <a class="btn btn-ghost" href="https://kilo.ai/install">Download Kilo Desktop</a>
+      <a class="btn btn-ghost" href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">Read the prompt</a>
     </div>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap two">
-    <div>
-      <h2>A benchmark score is one number</h2>
-      <p class="lede">What the model makes, how long it takes, and what the run costs, you learn only by running it.</p>
-    </div>
-    <div class="stat">
-      <div class="big">$4.56 to $36.30</div>
-      <p>What the same prompt cost per model in Kilo. The most expensive run cost about eight times the cheapest, and took about six hours.</p>
-    </div>
-  </div>
-</section>
-
-<section class="block alt">
-  <div class="wrap">
-    <h2>I get it. The weights are free. The compute isn't.</h2>
-    <p class="lede">So I ran a fair test. Each model got the identical prompt, its own fresh git worktree in Kilo, and no follow-up messages during the run. Every cost below is the figure Kilo reported for that run, and the code is here as each model wrote it.</p>
   </div>
 </section>
 
 <section class="block" id="builds">
   <div class="wrap">
-    <h2>Three workshops, one prompt</h2>
-    <p class="lede muted">Each build has its own speed, transparency and first-person controls.</p>
+    <h2>Pick a workshop</h2>
+    <p class="lede muted">Each build has its own controls: speed it up, turn on transparency to see underground, or switch to first person.</p>
     <div class="grid">
       <article class="card">
         <figure><img src="img/ergo.jpg" alt="Amazon Ergo's finished Santa's workshop at night, a timber hall with an open roof frame, from the build's default camera"></figure>
         <div class="body">
           <div class="setting">Thinking</div>
           <h3>Amazon Ergo</h3>
-          <dl><dt>Run time</dt><dd>52 min, including one approval wait</dd><dt>Cost in Kilo</dt><dd>$4.56</dd></dl>
           <div class="actions"><a class="btn btn-kilo btn-sm" href="ergo/">&#9654; Play</a><a class="btn btn-ghost btn-sm" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/ergo/source">Code</a></div>
         </div>
       </article>
@@ -175,7 +154,6 @@
         <div class="body">
           <div class="setting">Max</div>
           <h3>Kimi K3.1 Pro</h3>
-          <dl><dt>Run time</dt><dd>40 min</dd><dt>Cost in Kilo</dt><dd>$5.28</dd></dl>
           <div class="actions"><a class="btn btn-kilo btn-sm" href="kimi/">&#9654; Play</a><a class="btn btn-ghost btn-sm" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/kimi">Code</a></div>
         </div>
       </article>
@@ -184,7 +162,6 @@
         <div class="body">
           <div class="setting">Max</div>
           <h3>GLM 5.3</h3>
-          <dl><dt>Run time</dt><dd>about 6 h, unattended</dd><dt>Cost in Kilo</dt><dd>$34.71, plus $1.59 for two follow-ups that changed no code</dd></dl>
           <div class="actions"><a class="btn btn-kilo btn-sm" href="glm/">&#9654; Play</a><a class="btn btn-ghost btn-sm" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/glm">Code</a></div>
         </div>
       </article>
@@ -195,30 +172,19 @@
 
 <section class="block alt">
   <div class="wrap">
-    <h2>Run your own benchmark in three steps</h2>
+    <h2>Build your own in three steps</h2>
     <ol class="plan">
       <li><h3>Make a repo with one commit</h3><p>Create a GitHub repo with a README and clone it. Kilo needs that first commit to make worktrees; without it, every model writes into the same folder.</p></li>
       <li><h3>One worktree per model</h3><p>Open the repo in Kilo Desktop and start a New worktree session for each model. Run them one at a time, so two builds never use the same local port at once.</p></li>
-      <li><h3>Same prompt, then compare</h3><p>Paste the same prompt (here's <a href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">mine</a>), send no follow-ups, and note the time and cost in each session's footer. Then play the builds side by side.</p></li>
+      <li><h3>Same prompt, then compare</h3><p>Paste the same prompt (here's <a href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">mine</a>), send no follow-ups, and play the builds side by side.</p></li>
     </ol>
     <div class="ctas" style="justify-content:flex-start;margin-top:28px"><a class="btn btn-kilo" href="https://kilo.ai/install">Download Kilo Desktop</a></div>
   </div>
 </section>
 
-<section class="block close">
-  <div class="wrap">
-    <h2>Pick the model you watched ship</h2>
-    <p class="lede">Choose from what each model built for your prompt and what it cost, not from a table. Skip that, and you learn the price when the run ends.</p>
-    <div class="ctas">
-      <a class="btn btn-kilo" href="https://kilo.ai/install">Download Kilo Desktop</a>
-      <a class="btn btn-ghost" href="#builds">&#9654; Play the builds</a>
-    </div>
-  </div>
-</section>
-
 <footer class="foot">
   <div class="wrap">
-    <p>One run per model is a first look. Ergo offers only a Thinking setting in Kilo; Kimi and GLM ran at Max.</p>
+    <p>Each model ran once in Kilo Desktop, in its own git worktree, with no follow-up messages during the build. Ergo offers only a Thinking setting in Kilo; Kimi and GLM ran at Max.</p>
     <p>Code in each folder was written by the model named and is unedited, except the asset paths in ergo/index.html, changed so the build loads on GitHub Pages.</p>
     <p>Built by Federico Rubiano. <a href="https://github.com/federicorubiano/santa-workshop-bench">Repository on GitHub</a>.</p>
   </div>
