@@ -4,11 +4,11 @@ One prompt, run once per model in [Kilo Desktop](https://kilo.ai/install), each 
 
 **Play them:** https://federicorubiano.github.io/santa-workshop-bench/
 
-| Model | Setting | Run time | Cost in Kilo | Play | Code |
-|---|---|---|---|---|---|
-| Amazon Ergo | Thinking | 52 min, including one approval wait | $4.56 | [play](https://federicorubiano.github.io/santa-workshop-bench/ergo/) | [ergo/source](ergo/source) |
-| Kimi K3.1 Pro | Max | 40 min | $5.28 | [play](https://federicorubiano.github.io/santa-workshop-bench/kimi/) | [kimi](kimi) |
-| GLM 5.3 | Max | about 6 h, unattended | $34.71, plus $1.59 for two follow-ups that changed no code | [play](https://federicorubiano.github.io/santa-workshop-bench/glm/) | [glm](glm) |
+| Model | Setting | Play | Code |
+|---|---|---|---|
+| Amazon Ergo | Thinking | [play](https://federicorubiano.github.io/santa-workshop-bench/ergo/) | [ergo/source](ergo/source) |
+| Kimi K3.1 Pro | Max | [play](https://federicorubiano.github.io/santa-workshop-bench/kimi/) | [kimi](kimi) |
+| GLM 5.3 | Max | [play](https://federicorubiano.github.io/santa-workshop-bench/glm/) | [glm](glm) |
 
 One run per model is a first look. Ergo offers only a Thinking toggle in Kilo; Kimi and GLM ran at Max.
 
