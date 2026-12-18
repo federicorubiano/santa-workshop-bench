@@ -86,6 +86,8 @@
   dt { color:var(--muted); } dd { margin:0; }
   .actions { display:flex; gap:10px; margin-top:auto; padding-top:6px; }
   .actions .btn { flex:1; }
+  .codelink { color:var(--muted); font-size:14px; text-decoration:underline; text-underline-offset:3px; align-self:flex-start; }
+  .codelink:hover { color:var(--gold); }
   .caption { color:var(--muted); font-size:14px; margin-top:18px; }
 
   /* Plan */
@@ -115,8 +117,8 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="#top"><svg class="kilo" viewBox="0 0 100 100" role="img" aria-label="Kilo logo"><path fill="#fff" d="M0,0v100h100V0H0ZM92.5925926,92.5925926H7.4074074V7.4074074h85.1851852v85.1851852ZM61.1111044,71.9096084h9.2592593v7.4074074h-11.6402116l-5.026455-5.026455v-11.6402116h7.4074074v9.2592593ZM77.7777711,71.9096084h-7.4074074v-9.2592593h-9.2592593v-7.4074074h11.6402116l5.026455,5.026455v11.6402116ZM46.2962963,61.1114207h-7.4074074v-7.4074074h7.4074074v7.4074074ZM22.2222222,53.7040133h7.4074074v16.6666667h16.6666667v7.4074074h-19.047619l-5.026455-5.026455v-19.047619ZM77.7777711,38.8888889v7.4074074h-24.0740741v-7.4074074h8.2781918v-9.2592593h-8.2781918v-7.4074074h10.6591442l5.026455,5.026455v11.6402116h8.3884749ZM29.6296296,30.5555556h9.2592593l7.4074074,7.4074074v8.3333333h-7.4074074v-8.3333333h-9.2592593v8.3333333h-7.4074074v-24.0740741h7.4074074v8.3333333ZM46.2962963,30.5555556h-7.4074074v-8.3333333h7.4074074v8.3333333Z"/></svg><span><small>Santa workshop bench</small><b>Three open models</b></span></a>
-    <a class="btn btn-kilo btn-sm" href="https://kilo.ai/install">Download Kilo Desktop</a>
+    <a class="mark" href="#top"><svg class="kilo" viewBox="0 0 512 512" role="img" aria-label="Kilo logo"><path d="M512 0H0V512H512V0Z" fill="black"/><path d="M322 377H377V421H307.857L278 391.143V322H322V377ZM421 307.857L391.143 278H322V322L377 322V377H421V307.857ZM234 278H190V322H234V278ZM91 391.143L120.857 421H234V377H135V278H91V391.143ZM371.172 189.999V120.856L341.315 90.9995H278V135H327.172V189.999H278V233.999H421V189.999H371.172ZM135 91H91V233.999H135V184.5H190V233.999H234V184.5L190 140.5H135V91ZM234 91H190V140.5H234V91Z" fill="#FAF74F"/></svg><span><small>Santa’s workshop bench</small><b>Three open models</b></span></a>
+    <a class="btn btn-kilo btn-sm" href="https://kilo.ai/install?utm_source=github_pages&amp;utm_medium=landing_page&amp;utm_campaign=evergreen&amp;utm_content=santa-workshop-bench">Download Kilo Desktop</a>
   </div>
 </header>
 
@@ -147,7 +149,8 @@
         <div class="body">
           <div class="setting">Thinking</div>
           <h3>Amazon Ergo</h3>
-          <div class="actions"><a class="btn btn-kilo btn-sm" href="ergo/">&#9654; Play</a><a class="btn btn-ghost btn-sm" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/ergo/source">Code</a></div>
+          <div class="actions"><a class="btn btn-kilo" href="ergo/">&#9654; Play</a></div>
+          <a class="codelink" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/ergo/source">See the code it wrote on GitHub</a>
         </div>
       </article>
       <article class="card">
@@ -155,7 +158,8 @@
         <div class="body">
           <div class="setting">Max</div>
           <h3>Kimi K3.1 Pro</h3>
-          <div class="actions"><a class="btn btn-kilo btn-sm" href="kimi/">&#9654; Play</a><a class="btn btn-ghost btn-sm" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/kimi">Code</a></div>
+          <div class="actions"><a class="btn btn-kilo" href="kimi/">&#9654; Play</a></div>
+          <a class="codelink" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/kimi">See the code it wrote on GitHub</a>
         </div>
       </article>
       <article class="card">
@@ -163,7 +167,8 @@
         <div class="body">
           <div class="setting">Max</div>
           <h3>GLM 5.3</h3>
-          <div class="actions"><a class="btn btn-kilo btn-sm" href="glm/">&#9654; Play</a><a class="btn btn-ghost btn-sm" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/glm">Code</a></div>
+          <div class="actions"><a class="btn btn-kilo" href="glm/">&#9654; Play</a></div>
+          <a class="codelink" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/glm">See the code it wrote on GitHub</a>
         </div>
       </article>
     </div>
@@ -179,7 +184,7 @@
       <li><h3>One worktree per model</h3><p>Open the repo in Kilo Desktop and start a New worktree session for each model. Run them one at a time, so two builds never use the same local port at once.</p></li>
       <li><h3>Same prompt, then compare</h3><p>Paste the same prompt (here's <a href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">mine</a>), send no follow-ups, and play the builds side by side.</p></li>
     </ol>
-    <div class="ctas" style="justify-content:flex-start;margin-top:28px"><a class="btn btn-kilo" href="https://kilo.ai/install">Download Kilo Desktop</a></div>
+    <div class="ctas" style="justify-content:flex-start;margin-top:28px"><a class="btn btn-kilo" href="https://kilo.ai/install?utm_source=github_pages&amp;utm_medium=landing_page&amp;utm_campaign=evergreen&amp;utm_content=santa-workshop-bench">Download Kilo Desktop</a></div>
   </div>
 </section>
 

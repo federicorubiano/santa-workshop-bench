@@ -1,4 +1,4 @@
-# Santa workshop bench: same prompt, three open models
+# Santa’s workshop bench: same prompt, three open models
 
 One prompt, run once per model in [Kilo Desktop](https://kilo.ai/install), each in its own git worktree, with no follow-up messages during the run. The prompt is in [PROMPT.md](PROMPT.md).
 
