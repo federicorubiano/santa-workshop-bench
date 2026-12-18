@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Santa's workshop, built three ways</title>
-<meta name="description" content="One prompt, three open models, three Santa's workshops built from scratch. Play each one in your browser.">
+<title>Santa’s workshop, built three ways</title>
+<meta name="description" content="One prompt, three open models, three Santa’s workshops built from scratch. Play each one in your browser.">
 <style>
   :root {
     --pine:#0a2924; --pine-2:#0f3a32; --panel:rgba(8,33,30,.78); --line:rgba(255,231,172,.38);
@@ -130,8 +130,8 @@
   </div>
   <div class="wrap">
     <div class="eyebrow">One prompt, three open models</div>
-    <h1>Santa's workshop, <em>built three ways</em></h1>
-    <p class="sub">Three open models got the same prompt and built a Santa's workshop from scratch. Watch the elves raise the hall, look underground, and walk the finished workshop in first person.</p>
+    <h1>Santa’s workshop, <em>built three ways</em></h1>
+    <p class="sub">Each model got the same prompt and built a Santa’s workshop from scratch. Watch the elves raise the hall, look inside with transparency, and walk the finished workshop in first person.</p>
     <div class="ctas">
       <a class="btn btn-kilo" href="#builds">&#9654; Play the builds</a>
       <a class="btn btn-ghost" href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">Read the prompt</a>
@@ -142,10 +142,10 @@
 <section class="block" id="builds">
   <div class="wrap">
     <h2>Pick a workshop</h2>
-    <p class="lede muted">Each build has its own controls: speed it up, turn on transparency to see underground, or switch to first person.</p>
+    <p class="lede muted">Each one runs in your browser, at its own speed.</p>
     <div class="grid">
       <article class="card">
-        <figure><img src="img/ergo.jpg" alt="Amazon Ergo's finished Santa's workshop at night, a timber hall with an open roof frame, from the build's default camera"></figure>
+        <figure><img src="img/ergo.jpg" alt="Amazon Ergo’s finished Santa’s workshop at night, a timber hall with an open roof frame, from the build’s default camera"></figure>
         <div class="body">
           <div class="setting">Thinking</div>
           <h3>Amazon Ergo</h3>
@@ -154,7 +154,7 @@
         </div>
       </article>
       <article class="card">
-        <figure><img src="img/kimi.jpg" alt="Kimi K3.1 Pro's finished Santa's workshop, a timber hall with a green roof beside a frozen river and two docks, from the build's default camera"></figure>
+        <figure><img src="img/kimi.jpg" alt="Kimi K3.1 Pro’s finished Santa’s workshop, a timber hall with a green roof beside a frozen river and two docks, from the build’s default camera"></figure>
         <div class="body">
           <div class="setting">Max</div>
           <h3>Kimi K3.1 Pro</h3>
@@ -163,7 +163,7 @@
         </div>
       </article>
       <article class="card">
-        <figure><img src="img/glm.jpg" alt="GLM 5.3's finished Santa's workshop in daylight, a timber hall with a red roof on a stone base, from the build's default camera"></figure>
+        <figure><img src="img/glm.jpg" alt="GLM 5.3’s finished Santa’s workshop in daylight, a timber hall with a red roof on a stone base, from the build’s default camera"></figure>
         <div class="body">
           <div class="setting">Max</div>
           <h3>GLM 5.3</h3>
@@ -180,9 +180,9 @@
   <div class="wrap">
     <h2>Build your own in three steps</h2>
     <ol class="plan">
-      <li><h3>Make a repo with one commit</h3><p>Create a GitHub repo with a README and clone it. Kilo needs that first commit to make worktrees; without it, every model writes into the same folder.</p></li>
+      <li><h3>Make a repo with one commit</h3><p>Use a git repo with at least one commit (a README is enough). Kilo needs that commit to make worktrees; without it, every model writes into the same folder.</p></li>
       <li><h3>One worktree per model</h3><p>Open the repo in Kilo Desktop and start a New worktree session for each model. Run them one at a time, so two builds never use the same local port at once.</p></li>
-      <li><h3>Same prompt, then compare</h3><p>Paste the same prompt (here's <a href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">mine</a>), send no follow-ups, and play the builds side by side.</p></li>
+      <li><h3>Same prompt, then compare</h3><p>Paste <a href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">the same prompt</a>, send no follow-ups, and note the time and cost in each session’s footer.</p></li>
     </ol>
     <div class="ctas" style="justify-content:flex-start;margin-top:28px"><a class="btn btn-kilo" href="https://kilo.ai/install?utm_source=github_pages&amp;utm_medium=landing_page&amp;utm_campaign=evergreen&amp;utm_content=santa-workshop-bench">Download Kilo Desktop</a></div>
   </div>
