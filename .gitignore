@@ -1,0 +1,5 @@
+.kilo/
+node_modules/
+.DS_Store
+*.tgz
+src_tmp_unused

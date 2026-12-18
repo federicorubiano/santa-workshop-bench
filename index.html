@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same prompt, three open models: Santa's workshop</title>
+<style>
+  :root { --bg:#0b1622; --card:#12212f; --line:#24384a; --text:#e9f1f6; --muted:#9fb3c2; --accent:#f2c14e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; background:radial-gradient(ellipse at top, #16304a 0%, var(--bg) 60%); color:var(--text); min-height:100vh; }
+  main { max-width:1040px; margin:0 auto; padding:56px 24px 40px; }
+  h1 { font-size:clamp(28px,4vw,40px); margin:0 0 12px; letter-spacing:-0.01em; }
+  p.lede { color:var(--muted); font-size:17px; line-height:1.55; max-width:680px; margin:0 0 36px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; gap:14px; }
+  .card h2 { margin:0; font-size:21px; }
+  .setting { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+  dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:6px 14px; font-size:15px; }
+  dt { color:var(--muted); } dd { margin:0; }
+  .actions { display:flex; gap:10px; margin-top:auto; }
+  a.btn { flex:1; text-align:center; padding:11px 14px; border-radius:10px; text-decoration:none; font-weight:600; font-size:15px; }
+  a.play { background:var(--accent); color:#1a1405; } a.play:hover { filter:brightness(1.07); }
+  a.code { border:1px solid var(--line); color:var(--text); } a.code:hover { border-color:var(--muted); }
+  .note { color:var(--muted); font-size:14px; line-height:1.6; margin-top:28px; }
+  .note a { color:var(--accent); }
+  footer { color:var(--muted); font-size:13px; margin-top:36px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Same prompt, three open models</h1>
+  <p class="lede">One prompt asked each model to build an interactive 3D Santa's workshop from scratch: elves raise a timber hall, sleighs bring materials along a frozen river, and the finished workshop has tunnels, toy vaults and a first-person walk mode. Each model ran once in Kilo Desktop, in its own git worktree, with no follow-up messages during the run. Pick a build and press play.</p>
+  <div class="grid">
+    <section class="card">
+      <div class="setting">Thinking</div>
+      <h2>Amazon Ergo</h2>
+      <dl><dt>Run time</dt><dd>52 min, including one approval wait</dd><dt>Cost in Kilo</dt><dd>$4.56</dd></dl>
+      <div class="actions"><a class="btn play" href="ergo/">Play</a><a class="btn code" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/ergo/source">Code</a></div>
+    </section>
+    <section class="card">
+      <div class="setting">Max</div>
+      <h2>Kimi K3.1 Pro</h2>
+      <dl><dt>Run time</dt><dd>40 min</dd><dt>Cost in Kilo</dt><dd>$5.28</dd></dl>
+      <div class="actions"><a class="btn play" href="kimi/">Play</a><a class="btn code" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/kimi">Code</a></div>
+    </section>
+    <section class="card">
+      <div class="setting">Max</div>
+      <h2>GLM 5.3</h2>
+      <dl><dt>Run time</dt><dd>about 6 h, unattended</dd><dt>Cost in Kilo</dt><dd>$34.71, plus $1.59 for two follow-ups that changed no code</dd></dl>
+      <div class="actions"><a class="btn play" href="glm/">Play</a><a class="btn code" href="https://github.com/federicorubiano/santa-workshop-bench/tree/main/glm">Code</a></div>
+    </section>
+  </div>
+  <p class="note">One run per model is a first look. Ergo offers only a Thinking toggle in Kilo; Kimi and GLM ran at Max. Each build has its own speed, transparency and first-person controls. The full prompt is in <a href="https://github.com/federicorubiano/santa-workshop-bench/blob/main/PROMPT.md">PROMPT.md</a>. To run it yourself, <a href="https://kilo.ai/install">install Kilo</a>, open an empty repo, start one new worktree session per model and paste the prompt.</p>
+  <footer>Built by Federico Rubiano. Code in each folder written by the model named, unedited.</footer>
+</main>
+</body>
+</html>

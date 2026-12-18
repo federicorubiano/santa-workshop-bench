@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c252d" />
+  <title>Northlight | Santa's Workshop</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+  <main id="app" aria-label="Interactive 3D construction of Santa's workshop">
+    <canvas id="scene" aria-label="3D winter workshop scene"></canvas>
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div><p class="eyebrow">NORTHLIGHT / 90° N</p><h1>Santa’s workshop</h1></div>
+    </header>
+    <section class="phase-card" aria-live="polite">
+      <div class="phase-line"><span id="phase-dot"></span><span id="phase-name">Timber frame</span><span id="clock">00:00</span></div>
+      <p id="job-name">Setting out the sills</p>
+    </section>
+    <aside id="manifest" class="manifest" aria-label="Delivered material stock"></aside>
+    <aside id="underground" class="underground hidden" aria-label="Underhill navigation">
+      <div class="section-heading"><span>SECTION B</span><strong>Underhill</strong></div>
+      <p id="section-depth">3.8 m below the snow line</p>
+      <div class="section-map">
+        <svg viewBox="0 0 210 126" role="img" aria-label="Tunnel and vault plan">
+          <path class="map-tunnel" d="M32 112 L32 62 L96 62 M96 62 L174 62"/>
+          <path class="map-room" d="M65 24 H125 V90 H65 Z M132 24 H194 V90 H132 Z"/>
+          <path class="map-stair" d="M27 112 H37 M27 105 H37 M27 98 H37 M27 91 H37"/>
+          <circle class="map-you" id="map-you" cx="32" cy="112" r="4"/>
+        </svg>
+        <button data-visit="portal"><span>01</span>Portal stair<small>Approach & shoring</small></button>
+        <button data-visit="works"><span>02</span>Assembly vault<small>Hoist & work line</small></button>
+        <button data-visit="vault"><span>03</span>Toy archive<small>Racks & conveyor</small></button>
+      </div>
+      <p class="section-hint" id="section-hint">Cutaway view · select a chamber to inspect</p>
+    </aside>
+    <div id="crosshair" class="crosshair hidden" aria-hidden="true"></div>
+    <div id="walk-tip" class="walk-tip hidden"><strong>Walk the workshop</strong><span>WASD / arrows · mouse to look · Shift to hurry · Esc releases cursor</span></div>
+    <div id="toast" class="toast hidden" role="status"></div>
+    <footer class="control-wrap">
+      <div class="progress-meta"><span id="build-label">CONSTRUCTION</span><strong id="progress-value">0%</strong><span id="crew-count">12 elves on site</span></div>
+      <div class="progress-track" aria-label="Construction progress"><div id="progress-fill"></div><div class="phase-ticks"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <nav class="controls" aria-label="Simulation controls">
+        <button id="speed" class="control primary" title="Change simulation speed" aria-label="Simulation speed"><span class="speed-icon">▶</span><span id="speed-value">1×</span></button>
+        <button id="reset" class="control" title="Rebuild from the beginning" aria-label="Reset construction"><span class="reset-icon">↺</span><span>Reset</span></button>
+        <span class="divider"></span>
+        <button id="cutaway" class="control" title="Inspect internal and underground work" aria-pressed="false"><span class="cutaway-icon"></span><span>Transparency</span></button>
+        <button id="walk" class="control" title="Enter first-person walking mode" aria-pressed="false"><span class="walk-icon"></span><span>First person</span></button>
+      </nav>
+      <p class="orbit-hint" id="orbit-hint">Drag to orbit · scroll to explore</p>
+    </footer>
+    <div id="loading" class="loading"><div class="loading-star">✦</div><p>Preparing the Northlight site</p></div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
