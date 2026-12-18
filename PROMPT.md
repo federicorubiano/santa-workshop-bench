@@ -1,6 +1,6 @@
 # The prompt
 
-Every model got exactly this text, once, in a fresh git worktree in Kilo Desktop, with no follow-up messages during the run. It is the original Santa workshop prompt plus a last section ("Visibility and verification") added for this test.
+Every model got exactly this text, once, in a fresh git worktree in Kilo Desktop, with no follow-up messages during the run. It is the original Santa’s workshop prompt plus a last section ("Visibility and verification") added for this test.
 
 ```
 Build a polished, interactive 3D scene that simulates elves constructing Santa's workshop, supported by sleighs delivering materials along a frozen river.
